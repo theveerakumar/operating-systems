@@ -1,0 +1,30 @@
+# OS files
+*.o
+*.a
+*.so
+*.elf
+
+# Compiled programs
+cpu-sched
+cpu-sched-mlfq
+cpu-sched-lottery
+paging-policy
+
+# Build artifacts
+build/
+dist/
+*.pyc
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Notes
+notes/
+scratch/
